@@ -11,7 +11,13 @@ dependencies = [
     "numpy",
     "pandas",
     "matplotlib",
+    "seaborn",
+    "boto3",
+    "fg-data-profiling",
+    "jupyter-book>=2",
     "scikit-learn",
+    # Incluye las dependencias para entrenamiento.
+    "mlx-lm[train]",
 ]
 
 [tool.setuptools.packages.find]
