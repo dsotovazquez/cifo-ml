@@ -255,3 +255,4 @@ terraform.rc
 !*.tfvars.example
 !*.tfvars.json.example
 
+.DS_Store
