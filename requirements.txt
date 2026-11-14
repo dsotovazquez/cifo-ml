@@ -1,0 +1,7 @@
+numpy 
+pandas 
+matplotlib
+seaborn
+boto3
+fg-data-profiling
+jupyter-book>=2
