@@ -2,12 +2,16 @@ numpy
 pandas 
 matplotlib
 seaborn
+torch
 boto3
 fg-data-profiling
 jupyter-book>=2
 scikit-learn
+git+https://github.com/NVIDIA/structured-data-models.git
 
 # The extra [train] installs the training dependencies
 # The inference only dependencies are enough with mlx-lm
 mlx-lm[train]
 
+# Biblioteca para Balanceo de Clases Desbalanceadas
+imbalanced-learn
