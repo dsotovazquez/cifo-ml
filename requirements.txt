@@ -7,6 +7,8 @@ boto3
 fg-data-profiling
 jupyter-book>=2
 scikit-learn
+
+# Modelo Fundacional Tabular: Kumo
 git+https://github.com/NVIDIA/structured-data-models.git
 
 # The extra [train] installs the training dependencies
@@ -15,3 +17,15 @@ mlx-lm[train]
 
 # Biblioteca para Balanceo de Clases Desbalanceadas
 imbalanced-learn
+
+# Modelo XGBoost
+xgboost
+
+# Modelo LightGBM
+# libomp provides the OpenMP runtime used by LightGBM to run computations
+# in parallel across multiple CPU cores.
+# On macOS, install it from the terminal with: brew install libomp
+lightgbm
+
+# Modelo CatBoost
+catboost
