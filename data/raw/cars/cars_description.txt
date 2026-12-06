@@ -1,0 +1,44 @@
+Este dataset recoge información detallada sobre vehículos de segunda mano vendidos, con el objetivo de ayudar a nuestra empresa a automatizar el sistema de tasación de coches. Esto es, cuando llegue un nuevo coche, queremos predecir el precio por el que se puede vender.
+
+Atributos del dataset:
+	
+Price
+	Precio por el que se ha vendido el vehículo
+	
+Year
+	Año de matriculación
+	
+Kms
+	Kilómetros que lleva el vehículo
+	
+Miles
+	Millas que lleva el vehículo
+	
+Fuel
+	Tipo de combustible: diésel, gasolina o gas natural (CNG)
+	
+Transmission
+	Tipo de cambio de marchas: manual o automático
+	
+Owner
+	Número de propietario actual (si ha sido el primero, segundo...). UnRegistered Car: coche aún sin matricular (nuevo o casi nuevo, sin propietarios previos)
+	
+Seller
+	Tipo de vendedor
+	
+Drivetrain
+	Tipo de tracción de las ruedas: delantera (FWD), trasera (RWD) o en las cuatro ruedas (AWD)
+	
+Length
+	Longitud del vehículo
+	
+Width
+	Amplitud del vehículo
+	
+Height
+	Altura del vehículo
+	
+Seating
+	Número de asientos para pasajeros
+	
+

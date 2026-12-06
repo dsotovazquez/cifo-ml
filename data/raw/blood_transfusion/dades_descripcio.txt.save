@@ -1,0 +1,14 @@
+Un centre de donació de sang organitza campanyes periòdiques per recollir donacions. Abans de cada campanya vol saber quins donants és més probable 
+que tornin a donar, per tal de fer diferents tipus de publicitat segons si es prediu que una persona tornarà a donar o no.
+
+Volem construir un model de classificació binària que, a partir de l'historial d'un donant, predigui si tornarà a donar sang a la propera campanya.
+
+A les dades hi ha una fila per donant.
+
+- ritme       Donacions per mes des de la primera donació (donacions / antiguitat).
+- donacions   Nombre total de donacions històriques fetes pel donant.
+- ultima      Mesos transcorreguts des de l'última donació del donant.
+- antiguitat  Mesos transcorreguts des de la primera donació del donant.
+
+Variable objectiu
+- torna       1 = el donant va donar sang a la campanya següent; 0 = no hi va donar.
