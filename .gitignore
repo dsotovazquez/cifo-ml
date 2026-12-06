@@ -256,3 +256,6 @@ terraform.rc
 !*.tfvars.json.example
 
 .DS_Store
+
+# Models Artifacts
+**/artifacts/*
