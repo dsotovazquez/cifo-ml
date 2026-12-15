@@ -259,3 +259,6 @@ terraform.rc
 
 # Models Artifacts
 **/artifacts/*
+
+# Models Data
+**/data/*
