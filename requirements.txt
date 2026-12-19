@@ -29,3 +29,10 @@ lightgbm
 
 # Modelo CatBoost
 catboost
+
+# Framework para Redes Neuronales
+tensorflow
+
+# Biblioteca
+ipywidgets
+
